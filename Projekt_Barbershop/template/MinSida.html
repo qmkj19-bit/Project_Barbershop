@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Min Sida - Trollhättan Cutz</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+    
+<body class="contact-body">
+
+    <header>
+        
+        <div class="cart-container"> 
+            <a href="/kassa-sida" class="cart-link">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cart-count">0</span>
+                <span class="cart-text">Kassa</span>
+            </a>    
+        </div>
+
+        <h1>Välkommen, <span id="kund-namn-rubrik">Laddar...</span></h1>
+        <nav>
+            <ul>
+                <li><a href="/">Hem</a></li>
+                <li><a href="/bokning">Boka ny tid</a></li>
+                <li><a href="#" class="logout-link">Logga ut</a></li>
+            </ul>
+        </nav>
+    
+    </header>
+
+    <main class="contact-container">
+        <section class="contact-card bonus-section">
+            <h3>Dina Bonuspoäng</h3>
+            <p class="bonus-points-display"><span id="bonus-poang">0</span> poäng</p>
+            <p>Du får 10 poäng för varje klippning och varje köp du gör i butiken!</p>
+            
+            <div class="bonus-tiers">
+                <div class="bonus-tier-card">
+                    <h4>50 Poäng</h4>
+                    <p class="tier-reward">Få 10% rabatt</p>
+                    <p class="tier-desc">På produkter eller nästa bokning</p>
+                </div>
+                
+                <div class="bonus-tier-card">
+                    <h4>100 Poäng</h4>
+                    <p class="tier-reward">Få 20% rabatt</p>
+                    <p class="tier-desc">På produkter eller nästa bokning</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="dashboard-grid">
+            <section class="contact-card">
+                <h3> Dina Bokningar</h3>
+                <div id="mina-bokningar-lista">Laddar dina bokningar...</div>
+            </section>
+
+            <section class="contact-card">
+                <h3>Min Köphistorik</h3>
+                <div id="mina-kop-lista" class="history-list">
+                    <p>Laddar köphistorik...</p>
+                </div>
+            </section>
+        </div>
+
+        <section class="danger-zone">
+            <h3>Radera Konto</h3>
+            <p>Genom att radera ditt konto försvinner all din historik, dina poäng och dina bokningar från vårt system.</p>
+            <button onclick="raderaMittKonto()" class="btn-delete btn-delete-large">
+                Radera mitt konto permanent
+            </button>
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2026 Trollhättan Cutz. Följ oss på <a href="#">Instagram</a> | <a href="#">TikTok</a></p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Bli medlem - Trollhättan Cutz</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1><a href="/">Trollhättan Cutz</a></h1>
+    </header>
+
+
+    
+
+    <main class="contact-container"> 
+
+        <section class="about-hero">
+            <h2>Skapa konto</h2>
+        </section>
+
+        <section class="auth-section">
+            <div class="contact-card auth-card">
+                <form id="register-form">
+                    <div class="auth-form-group">
+                        <label for="reg-fornamn">Förnamn</label>
+                        <input type="text" id="reg-fornamn" required class="booking-input">
+                    </div>
+
+                    <div class="auth-form-group">
+                        <label for="reg-efternamn">Efternamn</label>
+                        <input type="text" id="reg-efternamn" required class="booking-input">
+                    </div>
+
+                    <div class="auth-form-group">
+                        <label for="reg-telefon">Telefon</label>
+                        <input type="tel" id="reg-telefon" required class="booking-input">
+                    </div>
+
+                    <div class="auth-form-group">
+                        <label for="reg-email">E-post</label>
+                        <input type="email" id="reg-email" required class="booking-input">
+                    </div>
+
+                    <div class="auth-form-group">
+                        <label for="reg-pass">Lösenord</label>
+                        <input type="password" id="reg-pass" required class="booking-input">
+                    </div>
+
+                    <button type="submit" class="btn-confirm btn-full-dark">
+                        Registrera mig
+                    </button>
+                </form>
+
+                <p class="auth-footer-text">
+                    Har du redan ett konto? <a href="/logga-in">Logga in här</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Trollhättan Cutz. Följ oss på <a href="#">Instagram</a> | <a href="#">TikTok</a></p>
+    </footer>
+
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

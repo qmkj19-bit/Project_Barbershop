@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakta Oss - Trollhättan Cutz</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body class="contact-body">
+
+    <header>
+        <div class="cart-container"> 
+            <a href="/kassa-sida" class="cart-link">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cart-count">0</span>
+                <span class="cart-text">Kassa</span>
+            </a>    
+        </div>
+
+        <h1><a href="/">Trollhättan Cutz</a></h1>
+        <nav>
+            <ul>
+                <li><a href="/bokning">Bokning</a></li>
+                <li><a href="/Kontakta" class="active">Kontakta oss</a></li>
+                <li><a href="/produkter-sida">Produkter</a></li>
+                <li><a href="/om-oss-sida">Om oss</a></li>
+                <li id="menu-admin-link"><a href="/admin-panel">Admin</a></li>
+                <li id="menu-login-link"><a href="/logga-in">Logga in</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-container">
+    <section class="about-hero">
+        <h2>Här hittar du oss!</h2>
+        <p>Vi finns tillgängliga via telefon och mail eller så kan du bara komma förbi salongen.</p>
+    </section>
+
+    <div class="contact-layout">
+        <section class="contact-card info-card">
+            <h3>Kontaktuppgifter</h3>
+            <div class="contact-info">
+                <p>
+                    <strong>Telefon:</strong><br>
+                    <span class="contact-detail-text">076 908 55 94</span>
+                </p>
+                <p>
+                    <strong>E-post:</strong><br> 
+                    <span class="contact-detail-text">barber@trollhattancutz.se</span>
+                </p>
+                <p>
+                    <strong>Adress:</strong><br> 
+                    Gustava Melins gata 2<br>
+                    461 32 Trollhättan<br>
+                    <span class="contact-subtext">(Högskolan Väst)</span>
+                </p>
+            </div>
+
+            <h3 class="spaced-heading">Öppettider</h3>
+            <div class="contact-info">
+                <p><strong>Måndag - Söndag:</strong> 09:00 - 18:00</p>
+            </div>
+        </section> <section class="contact-card map-static-card">
+            <h3 class="tight-heading">Karta</h3>
+            <p class="contact-subtext map-subtext">Gustava Melins gata 2, 461 32 Trollhättan</p>
+            <div class="map-static-wrapper">
+                <img src="/static/karta.jpg" alt="Karta över Trollhättan Cutz" class="static-map-image">
+            </div>
+        </section>
+    </div>
+</main>
+
+    <footer>
+        <p>&copy; 2026 Trollhättan Cutz. Följ oss på <a href="#">Instagram</a> | <a href="#">TikTok</a></p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logga in - Trollhättan Cutz</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="contact-body">
+
+    <header>
+        <h1><a href="/">Trollhättan Cutz</a></h1>
+        <nav>
+            <ul>
+                <li><a href="/bokning">Bokning</a></li>
+                <li><a href="/Kontakta">Kontakta oss</a></li>
+                <li><a href="/produkter-sida">Produkter</a></li>
+                <li><a href="/om-oss-sida">Om oss</a></li>
+                <li id="menu-admin-link"><a href="/admin-panel">Admin</a></li>
+                <li id="menu-login-link"><a href="/logga-in" class="active">Logga in</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main class="contact-container">
+
+        <section class="about-hero">
+            <h2>Logga in</h2>
+            <p>Få tillgång till dina bokningar och samla bonuspoäng</p>
+        </section>
+
+        <section class="auth-section">
+            <div class="contact-card auth-card">
+                
+                <form id="login-form">
+                    <div class="auth-form-group">
+                        <label for="login-email">E-post</label>
+                        <input type="email" id="login-email" placeholder="Din e-postadress" required class="booking-input">
+                    </div>
+
+                    <div class="auth-form-group">
+                        <label for="login-password">Lösenord</label>
+                        <input type="password" id="login-password" placeholder="Lösenord" required class="booking-input">
+                    </div>
+
+                    <button type="submit" class="btn-confirm btn-full-dark">
+                        Logga in
+                    </button>
+                    
+                    <p class="auth-footer-text"> 
+                        Inget konto? <a href="/registrera">Skapa ett här</a>
+                    </p>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    
+    <footer>
+        <p>&copy; 2026 Trollhättan Cutz. Följ oss på <a href="#">Instagram</a> | <a href="#">TikTok</a></p>
+    </footer>
+
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

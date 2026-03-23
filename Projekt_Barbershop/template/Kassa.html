@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kassa - Trollhättan Cutz</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body class="contact-body">
+    
+        <header>
+            <h1><a href="/">Trollhättan Cutz</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="/">Hem</a></li>
+                    <li><a href="/produkter-sida">Tillbaka till produkter</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="contact-container">
+            
+            <section class="about-hero">
+                <h2>Slutför din beställning</h2>
+            </section>
+
+            <div class="checkout-wrapper">
+                
+                <div id="order-summary" class="contact-card checkout-col">
+                    <h3 class="checkout-heading"> Din varukorg</h3>
+                    <p class="cart-count-text">Antal varor: <span id="display-count">0</span> st</p>
+    
+                    <ul id="cart-items-list" class="cart-items-list">
+                        </ul>
+    
+                    <hr class="section-divider">
+                    
+                    <p class="total-price-text"><strong>Totalt: <span id="total-price">0</span> kr</strong></p>
+                    
+                    <div class="cart-actions">
+                        <button id="empty-cart-btn" class="btn-secondary">
+                            Töm varukorg
+                        </button>
+                    </div>
+                </div>
+    
+                <div class="contact-card checkout-col-large">
+                    <form id="payment-form">
+                        
+                        <h3 class="checkout-heading"> Leveransadress</h3>
+                        <div class="form-row">
+                            <input type="text" id="cust-fname" placeholder="Förnamn" required class="booking-input">
+                            <input type="text" id="cust-lname" placeholder="Efternamn" required class="booking-input">
+                        </div>
+                        <input type="text" id="cust-address" placeholder="Gatuadress" required class="booking-input">
+                        
+                        <div class="form-row" style="margin-bottom: 25px;">
+                            <input type="text" id="cust-zip" placeholder="Postnr" required class="booking-input input-short">
+                            <input type="text" id="cust-city" placeholder="Ort" required class="booking-input">
+                        </div>
+    
+                        <h3 class="checkout-heading">Betalning</h3>
+                        <input type="text" id="card-name" placeholder="Namn på kortet" required class="booking-input">
+                        <input type="text" id="card-number" placeholder="Kortnummer (16 siffror)" maxlength="16" required class="booking-input">
+                        
+                        <div class="form-row">
+                            <input type="text" id="card-expiry" placeholder="MM/ÅÅ" maxlength="5" required class="booking-input">
+                            <input type="text" id="card-cvc" placeholder="CVC" maxlength="3" required class="booking-input input-short">
+                        </div>
+    
+                        <button type="submit" class="btn-checkout-final">
+                            Slutför betalning
+                        </button>
+                    </form>
+                </div>
+    
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Trollhättan Cutz. Följ oss på <a href="#">Instagram</a> | <a href="#">TikTok</a></p>
+        </footer>
+    
+        <script src="/static/script.js"></script>    
+    </body>
+</html>

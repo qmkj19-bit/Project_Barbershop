@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adminpanel - Trollhättan Cutz</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="contact-body"> 
+    
+    <header>
+        <h1>Adminpanel</h1>
+        <nav>
+            <ul>
+                <li><a href="/">Tillbaka till hemsidan</a></li>
+                <li><a href="#" class="logout-link">Logga ut</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-container">
+        
+        <section class="about-hero">
+            <h2>Översikt & Hantering</h2>
+            <p>Välkommen! Här styr du personal, produkter och ser alla bokningar.</p>
+        </section>
+        
+        <div class="dashboard-grid">
+            
+            <section class="contact-card">
+                <h3>Hantera Tjänster</h3>
+                <form id="manage-service-form">
+                    <div class="auth-form-group">
+                        <select id="service-select" required class="booking-input">
+                            <option value="new">-- Skapa ny tjänst --</option>
+                        </select>
+                    </div>
+
+                    <div class="auth-form-group" id="new-service-name-group">
+                        <input type="text" id="service-name" placeholder="Tjänstens namn (T.ex. Klippning)" class="booking-input">
+                    </div>
+                    <div class="auth-form-group" id="new-service-price-group">
+                        <input type="number" id="service-price" placeholder="Pris i kr (T.ex. 250)" class="booking-input">
+                    </div>
+                    <div class="auth-form-group" id="new-service-time-group">
+                        <input type="number" id="service-time" placeholder="Tidsåtgång i minuter (T.ex. 30)" class="booking-input">
+                    </div>
+                    <div class="auth-form-group" id="new-service-desc-group">
+                        <input type="text" id="service-desc" placeholder="Kort beskrivning (Frivilligt)" class="booking-input">
+                    </div>
+
+                    <div class="button-group-flex">
+                        <button type="submit" id="service-submit-btn" class="btn-confirm flex-btn">Spara ny tjänst</button>
+                        <button type="button" id="service-delete-btn" class="btn-delete flex-btn" style="display: none;">
+                             Ta bort helt
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="contact-card">
+                <h3>Lägg till ny frisör</h3>
+                <form id="add-barber-form">
+                    <div class="auth-form-group">
+                        <input type="email" id="barber-email" placeholder="E-postadress" required class="booking-input">
+                    </div>
+                    <div class="auth-form-group">
+                        <input type="text" id="barber-name" placeholder="Namn" required class="booking-input">
+                    </div>
+                    <div class="auth-form-group">
+                        <input type="password" id="barber-pass" placeholder="Lösenord" required class="booking-input">
+                    </div>
+                    <div class="auth-form-group checkbox-group">
+                        <input type="checkbox" id="is-admin-check">
+                        <label for="is-admin-check">Ge admin-rättigheter</label>
+                    </div>
+                    <button type="submit" class="btn-confirm btn-full-dark">Spara frisör</button>
+                </form>
+            </section>
+
+            <section class="contact-card">
+                <h3>Ta bort frisör</h3>
+                <form id="delete-barber-form">
+                    <div class="auth-form-group">
+                        <select id="barber-delete-select" required class="booking-input">
+                            <option value="">-- Välj frisör att ta bort --</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-delete btn-full-dark">Ta bort frisör permanent</button>
+                </form>
+            </section>
+
+            <section class="contact-card">
+                <h3>Hantera Produkter</h3>
+                <form id="manage-product-form">
+                    <div class="auth-form-group">
+                        <select id="prod-select" class="booking-input">
+                            <option value="new">-- Skapa ny produkt --</option>
+                        </select>
+                    </div>
+                    <div class="auth-form-group" id="new-prod-name-group">
+                        <input type="text" id="prod-name" placeholder="Produktnamn" required class="booking-input">
+                    </div>
+                    <div class="auth-form-group" id="new-prod-price-group">
+                        <input type="number" id="prod-price" placeholder="Pris (kr)" required class="booking-input">
+                    </div>
+                    <div class="auth-form-group" id="new-prod-stock-group">
+                        <input type="number" id="prod-stock-add" placeholder="Antal i lager" required class="booking-input">
+                    </div>
+
+                    <div class="button-group-flex">
+                        <button type="submit" id="prod-submit-btn" class="btn-confirm flex-btn">Spara produkt</button>
+                        <button type="button" id="prod-decrease-btn" class="btn-warning flex-btn" title="Dra av från lagersaldot">
+                             Minska saldo
+                        </button>
+                    </div>
+                    <button type="button" id="prod-delete-btn" class="btn-delete btn-full-dark" style="margin-top: 10px; display: none;">
+                         Radera produkt helt
+                    </button>
+                </form>
+            </section>
+
+        </div>
+
+        <section class="contact-card dashboard-full-width">
+            <h3>Personalens Scheman</h3>
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Datum</th>
+                            <th>Frisör</th>
+                            <th>Arbetspass</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-schedule-list">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="contact-card dashboard-full-width">
+            <h3>Alla inbokade kunder</h3>
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Datum & Tid</th>
+                            <th>Kund</th>
+                            <th>Frisör</th>
+                            <th>Tjänst</th>
+                            <th>Åtgärd</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-booking-list">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 Trollhättan Cutz. Följ oss på <a href="#">Instagram</a> | <a href="#">TikTok</a></p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

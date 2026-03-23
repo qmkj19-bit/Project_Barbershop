@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Produkter - Trollhättan Cutz</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <div class="cart-container"> 
+            <a href="/kassa-sida" class="cart-link">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cart-count">0</span>
+                <span class="cart-text">Kassa</span>
+            </a>
+        </div>
+        
+        <h1><a href="/">Trollhättan Cutz</a></h1>
+        <nav>
+            <ul>
+                <li><a href="/bokning">Bokning</a></li>
+                <li><a href="/Kontakta">Kontakta oss</a></li>
+                <li><a href="/produkter-sida" class="active">Produkter</a></li>
+                <li><a href="/om-oss-sida">Om oss</a></li>
+                <li id="menu-admin-link"><a href="/admin-panel">Admin</a></li>
+                <li id="menu-login-link"><a href="/logga-in">Logga in</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="products-hero">
+            <h2>Våra Produkter</h2>
+            <p>Köp samma produkter som proffsen använder</p>
+        </section>
+
+        <div id="product-list" class="priser-container">
+            <p class="loading-text">Hämtar produkter från lagret...</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Trollhättan Cutz. Följ oss på <a href="#">Instagram</a> | <a href="#">TikTok</a></p>
+    </footer>
+
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

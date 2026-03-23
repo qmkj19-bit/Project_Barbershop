@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boka Tid - Trollhättan Cutz</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+<body>
+
+
+    <header>
+        <div class="cart-container"> 
+            <a href="/kassa-sida" class="cart-link">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cart-count">0</span>
+                <span class="cart-text">Kassa</span>
+            </a>
+        </div>
+
+
+        <h1><a href="/">Trollhättan Cutz</a></h1>
+        <nav>
+            <ul>
+                <li><a href="/bokning" class="active">Bokning</a></li>
+                <li><a href="/Kontakta">Kontakta oss</a></li>
+                <li><a href="/produkter-sida">Produkter</a></li>
+                <li><a href="/om-oss-sida">Om oss</a></li>
+                <li id="menu-admin-link"><a href="/admin-panel">Admin</a></li>
+                <li id="menu-login-link"><a href="/logga-in">Logga in</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+
+    <main>
+
+        <section class="about-hero">
+            <h2>Boka din Behandling</h2>
+            <p>Välj tjänst, frisör och en tid som passar dig</p>
+        </section>
+
+
+
+        <section id="booking-form-section">
+
+
+                <div class="booking-container">
+
+                    <form id="booking-form">
+
+                        <div class="booking-step">
+                            <h3>1. Välj tjänst</h3>
+                             <div class="service-grid" id="services-container">
+                                 <p>Laddar tjänster...</p>
+                            </div>
+                        </div>
+
+                        <div class="booking-step">
+                            <h3>2. Välj frisör</h3>
+                            <div class="service-grid" id="barbers-container">
+                                <p>Laddar frisörer...</p>
+                            </div>
+                        </div>
+                        
+                        <div class="booking-step">
+                            <h3>3. Välj datum och tid</h3>
+                            <input type="date" id="date" name="date" required onchange="uppdateraTider()" class="booking-input">
+
+                            <p class="booking-label-text"><label for="selected-time">Tillgängliga tider:</label></p>
+                            
+                            <select id="selected-time" name="selected-time" required class="booking-input">
+                                <option value="">Välj tjänst, frisör och datum först...</option>
+                            </select>
+                        </div>
+
+
+                        <div class="booking-step customer-section">
+                            <h3>4. Dina uppgifter</h3>
+                            <div class="customer-info">
+                                <input type="text" id="cust-name" placeholder="Ditt namn" required class="booking-input">
+                                <input type="email" id="cust-email" placeholder="Din epost" required class="booking-input">
+                                <input type="tel" id="cust-phone" placeholder="Telefonnummer" required class="booking-input">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-confirm">Bekräfta bokning</button>
+                    
+                    </form>
+
+                </div> 
+        </section>
+    
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Trollhättan Cutz. Följ oss på <a href="#">Instagram</a> | <a href="#">TikTok</a></p>
+    </footer>
+
+
+    <script src="/static/script.js"></script>
+
+
+</body>
+</html>

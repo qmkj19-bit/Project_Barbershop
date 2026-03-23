@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ditt Schema - Trollhättan Cutz</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="admin-body">
+
+    <header>
+        <h1>Frisörpanel - Hantera ditt schema</h1>
+        <nav>
+            <ul>
+                <li><a href="/">Tillbaka till hemsidan</a></li>
+                <li><a href="#" class="logout-link">Logga ut</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-container">
+
+        <section class="about-hero">
+            <h2>Välkommen, <span id="frisor-namn">Frisör</span>!</h2>
+            <p>Här lägger du in de tider du är tillgänglig för bokning. För att ha en obokningsbar rast, skapa två separata arbetspass för samma dag.</p>
+        </section>
+
+        <div class="dashboard-grid">
+
+            <section class="contact-card">
+                <h3>ssLägg till arbetspass</h3>
+                <form id="add-schedule-form">
+                    <div class="auth-form-group">
+                        <label for="work-date">Datum:</label>
+                        <input type="date" id="work-date" required class="booking-input">
+                    </div>
+                    <div class="auth-form-group">
+                        <label for="start-time">Starttid:</label>
+                        <input type="time" id="start-time" required class="booking-input">
+                    </div>
+                    <div class="auth-form-group">
+                        <label for="end-time">Sluttid:</label>
+                        <input type="time" id="end-time" required class="booking-input">
+                    </div>
+                    <button type="submit" class="btn-confirm btn-full-dark">Spara arbetspass</button>
+                </form>
+            </section>
+
+            <section class="contact-card">
+                <h3>Din tillgänglighet</h3>
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Datum</th>
+                                <th>Tid</th>
+                                <th>Åtgärd</th>
+                            </tr>
+                        </thead>
+                        <tbody id="my-schedule-list">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <section class="contact-card dashboard-full-width">
+            <h3>Dina inbokade kunder</h3>
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Datum & Tid</th>
+                            <th>Kund</th>
+                            <th>Tjänst</th>
+                            <th>Åtgärd</th>
+                        </tr>
+                    </thead>
+                    <tbody id="frisor-booking-list">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+
+
+        </main>
+    
+    <footer>
+        <p>&copy; 2026 Trollhättan Cutz. Följ oss på <a href="#">Instagram</a> | <a href="#">TikTok</a></p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
